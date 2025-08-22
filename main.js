@@ -21,12 +21,11 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         const data = await response.json();
-        console.log(data.fact)
         title.textContent = data.fact
       }
       
-      catch(error){
-        console.log(error)
-      }
+     catch(error){
+      console.log(error)
+     }
   });
 });
